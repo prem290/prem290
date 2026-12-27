@@ -9,7 +9,7 @@ I build AI tools that show their sources. At **Infosys Springboard**, I worked o
 
 I’m a computer science student at Garden City University, open to **AI/ML and software engineering internships**.
 
-[Portfolio](https://portfolio-prem290.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mahendrakar-premkumar-69a33b3a7/) · [All repositories](https://github.com/prem290?tab=repositories) · [Contributions](https://github.com/prem290#year-list-container)
+[Portfolio](https://portfolio-lilac-phi-22.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mahendrakar-premkumar-69a33b3a7/) · [All repositories](https://github.com/prem290?tab=repositories) · [Contributions](https://github.com/prem290#year-list-container)
 
 ## Selected projects
 
